@@ -21,23 +21,17 @@ Tanzania's tourism sector contributes ~17% to GDP and generates over $2.4 billio
 ## Project Structure
 
 ```
-├── Train.csv                          # Training data (4,809 rows)
-├── Test.csv                           # Test data (1,601 rows)
+├── Train.csv                          # Training data
+├── Test.csv                           # Test data
 ├── SampleSubmission.csv               # Expected submission format
 ├── VariableDefinitions.csv            # Column descriptions
-├── tanzania_tourism_prediction.ipynb  # Main notebook (fully commented)
+├── tanzania_tourism_prediction.ipynb  # Notebook
 └── submission.csv                     # Final predictions
 ```
 
 ## Dataset
 
-6,476 rows of tourist expenditure data collected by the National Bureau of Statistics (NBS) of Tanzania across 7 departure points:
-
-- Julius Nyerere International Airport
-- Kilimanjaro International Airport
-- Abeid Amani Karume International Airport
-- Namanga, Tunduma, Mtukula and Manyovu border points
-
+Tourist expenditure data collected by the National Bureau of Statistics (NBS) of Tanzania across 7 departure points.
 ### Key Features
 
 | Feature | Description |
@@ -73,7 +67,7 @@ Tanzania's tourism sector contributes ~17% to GDP and generates over $2.4 billio
 **LightGBM Regressor** with 5-fold cross-validation and early stopping.
 ```python
 params = {
-    'objective': 'regression_l1',  # optimise directly for MAE
+    'objective': 'regression_l1',  # optimised directly for MAE
     'n_estimators': 1000,
     'learning_rate': 0.05,
     'num_leaves': 63,
