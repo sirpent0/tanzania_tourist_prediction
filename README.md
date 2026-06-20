@@ -1,6 +1,6 @@
 # Tanzania Tourism Expenditure Prediction
 
-A machine learning project to predict how much a tourist will spend when visiting Tanzania, built for the [Zindi Tanzania Tourism Prediction Challenge](https://zindi.africa).
+A machine learning project to predict how much a tourist will spend when visiting Tanzania, built for the [Zindi Tanzania Tourism Prediction Challenge](https://zindi.africa/competitions/tanzania-tourism-prediction).
 
 
 ## Problem Statement
